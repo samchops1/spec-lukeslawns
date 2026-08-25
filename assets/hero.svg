@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="hTitle">
+  <title id="hTitle">Parker lot with a mower route</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7eb4d4"/>
+      <stop offset="0.55" stop-color="#c5dce8"/>
+      <stop offset="1" stop-color="#f3d48a"/>
+    </linearGradient>
+    <pattern id="stripes" width="28" height="80" patternUnits="userSpaceOnUse">
+      <rect width="14" height="80" fill="#2a8a3e"/>
+      <rect x="14" width="14" height="80" fill="#176b2e"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="420" fill="url(#sky)"/>
+  <circle cx="560" cy="58" r="36" fill="#f0b429"/>
+  <path d="M0 168 C80 148 140 178 220 158 C300 138 360 170 440 152 C520 134 580 160 640 148 V220 H0 Z" fill="#8aa07a"/>
+  <path d="M0 188 C90 172 170 196 260 180 C350 164 430 192 520 176 C580 166 620 180 640 174 V220 H0 Z" fill="#6b7f5c"/>
+  <rect x="0" y="210" width="640" height="210" fill="url(#stripes)"/>
+  <path d="M0 210h640" stroke="#14522d" stroke-width="4"/>
+  <rect x="0" y="318" width="640" height="72" fill="#d8d0be"/>
+  <path d="M0 318h640" stroke="#c4bbA6" stroke-width="3"/>
+  <g stroke="#b6ad9a" stroke-width="1.5">
+    <path d="M80 318v72M160 318v72M240 318v72M320 318v72M400 318v72M480 318v72M560 318v72"/>
+    <path d="M0 354h640"/>
+  </g>
+  <rect x="88" y="126" width="168" height="96" fill="#efe8d6"/>
+  <polygon points="78,126 172,78 266,126" fill="#6b4226"/>
+  <rect x="148" y="168" width="32" height="54" fill="#1e2d4a"/>
+  <rect x="104" y="150" width="28" height="22" fill="#1e2d4a"/>
+  <rect x="212" y="150" width="28" height="22" fill="#1e2d4a"/>
+  <rect x="196" y="178" width="40" height="28" fill="#c4bbA6"/>
+  <rect x="72" y="214" width="200" height="10" fill="#c4bbA6"/>
+  <rect x="248" y="196" width="56" height="36" fill="#1e2d4a"/>
+  <rect x="254" y="202" width="20" height="12" fill="#7eb4d4"/>
+  <circle cx="260" cy="234" r="8" fill="#1a1612"/>
+  <circle cx="292" cy="234" r="8" fill="#1a1612"/>
+  <rect x="40" y="248" width="10" height="70" fill="#6b4226"/>
+  <rect x="28" y="242" width="34" height="10" fill="#efe8d6"/>
+  <g transform="translate(390 248)">
+    <rect x="18" y="18" width="52" height="16" rx="3" fill="#1e2d4a"/>
+    <rect x="8" y="8" width="28" height="18" rx="3" fill="#f0b429"/>
+    <circle cx="22" cy="38" r="10" fill="#1a1612"/>
+    <circle cx="58" cy="38" r="10" fill="#1a1612"/>
+    <circle cx="22" cy="38" r="4" fill="#efe8d6"/>
+    <circle cx="58" cy="38" r="4" fill="#efe8d6"/>
+    <rect x="64" y="22" width="18" height="6" fill="#176b2e"/>
+  </g>
+  <path d="M390 268 C430 262 470 274 520 266" fill="none" stroke="#14522d" stroke-width="3" stroke-dasharray="8 6"/>
+</svg>
